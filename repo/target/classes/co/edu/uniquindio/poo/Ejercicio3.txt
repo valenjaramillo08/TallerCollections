@@ -1,0 +1,3 @@
+Resultado de lo que imprime el bloque de codigo:
+
+[Chicago, Boston, Alabama]
